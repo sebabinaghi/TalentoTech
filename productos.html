@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Drones en venta y control remoto, reseñas de clientes y formulario de contacto para hacerme preguntas.">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <title>Productos | SebaSkyExplorer</title>
+</head>
+<body>
+    <header>
+        <h1>SebaSkyExplorer</h1>
+        <h2>Tu página de guía para drones</h2>
+        <nav>
+            <ul class="navbar">
+                <li><a class="navbar-links" href="index.html">Inicio</a></li>
+                <li><a class="navbar-links" href="productos.html">Productos</a></li>
+                <li><a class="navbar-links" href="consejos.html">Consejos</a></li>
+                <li><a class="navbar-links" href="sobre-mi.html">Sobre mi</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2 class="espacio">Drones en venta:</h2>
+            <div class="navbar prod-card">
+                <article class="producto">
+                    <h3>Drone DJI Neo</h3>
+                    <img src="neo.png" alt="Imagen de dji neo" width="150px">
+                    <p>$600.000</p>
+                    <p>Mini dron para principiantes</p>
+                    <a href="compra.html" class="comprar-link">Agregar al Carrito <i class="fa-solid fa-cart-shopping"></i></a>
+                </article>
+                <article class="producto">
+                    <h3>Drone DJI Mini 3</h3>
+                    <img src="mini3.png" alt="Imagen de dji mini 3" width="150px">
+                    <p>$900.000</p>
+                    <p>Dron pequeño para principiantes</p>
+                    <a href="compra.html" class="comprar-link">Agregar al Carrito <i class="fa-solid fa-cart-shopping"></i></a></i>
+                </article>
+                <article class="producto">
+                    <h3>Control RC</h3>
+                    <img src="rc2.png" alt="Imagen de control remoto" width="150px">
+                    <p>$300.000</p>
+                    <p>Control con pantalla integrada</p>
+                    <a href="compra.html" class="comprar-link">Agregar al Carrito <i class="fa-solid fa-cart-shopping"></i></a>
+                </article>
+            </div>
+        </section>
+        <h2>Reseñas</h2>
+        <section class="reseñas">
+            <section class="card">
+                <p>Nombre: Juan Cometti <i class="fa-solid fa-certificate"></i></p>
+                <p>Comentario: Me gustó mucho el dron DJI Neo para poder aprender a manejar un dron y poder hacer fotos y videos de los lugares que me gustaba tener material aéreo.</p>
+                <img src="neo-usado.jpg" alt="foto del neo usado">
+            </section>
+            <section class="card">
+                <p>Nombre: María Sánchez <i class="fa-solid fa-certificate"></i></p>
+                <p>Comentario: Estoy fascinada con el DJI Mini 3 porque pude mejorar mis tomas con este dron. Recibí una atención excelente en todo el proceso de compra y muy buena asesoría por parte del vendedor.</p>
+                <img src="mini-usado.jpg" alt="foto del mini 3 usado">
+            </section>
+        </section>
+
+        <section class="espacio">
+            <h2>Contacto</h2>
+            <div class="formulario">
+                <form action="https://formspree.io/f/xwpnjbrk" method="post" onsubmit="alert('Gracias por tu mensaje. Te responderé pronto')">
+                <div><label for="nombre">Nombre y Apellido</label><input type="text" id="nombre" name="nombre" required placeholder="Juan Perez"></div>
+                <div><label for="email">E-mail</label><input type="email" id="email" name="email" required placeholder="abc123@gmail.com"></div>
+                <div><label for="comentarios">Comentarios</label><textarea name="comentarios" id="comentarios" required placeholder="Comentario"></textarea></div>
+                <div><button class="enviar" type="submit">Enviar</button></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <h2 id="redes">Mis redes:</h2>
+        <ul class="flex navbar redes">
+            <li><a href="https://www.youtube.com/@sebaskyexplorer" target="_blank"><img class="img-logo" src="https://upload.wikimedia.org/wikipedia/commons/e/ef/Youtube_logo.png" alt="Logo de Youtube" width="45px"></a></li>
+            <li><a href="https://www.instagram.com/sebaskyexplorer/" target="_blank"><img class="img-logo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/960px-Instagram_logo_2022.svg.png" alt="Logo de Instagram" width="37px"></a></li>
+            <li><a href="https://wa.me/5491152593995?text=Hola%20SebaSkyExplorer,%20quería%20comunicarme%20con%20vos" target="_blank"><img class="img-logo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/WhatsApp.svg/512px-WhatsApp.svg.png" alt="Logo de WhatsApp" width="47px"></a></li>
+        </ul>
+    </footer>
+</body>
+</html>

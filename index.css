@@ -1,0 +1,109 @@
+body::-webkit-scrollbar {width: 10px;}
+body::-webkit-scrollbar-thumb {background-color: rgb(11, 77, 219); border-radius: 10px; border: 2px solid lime;}
+
+html, body {margin: 0; padding: 0; width: 100%; min-height: 100vh; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; overflow: auto; background-image: url(https://images.unsplash.com/photo-1464618663641-bbdd760ae84a?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8Zm9uZG8lMjBkZWwlMjBzaXRpbyUyMHdlYnxlbnwwfHwwfHx8MA%3D%3D); background-repeat: round;}
+header {background-color: rgb(243, 235, 235); padding-bottom: 5px; position: fixed;  top: 0;  left: 0;  width: 100%;  z-index: 1000;}
+
+h1 {color: rgb(8, 24, 247); margin: 0; text-align: center;}
+h2 {color: rgb(5, 151, 177); font-size: 19px; margin: 5px; text-align: center;}
+h3 {color: rgb(56, 50, 50); margin-bottom: 0;}
+
+.navbar-links {text-decoration: none; color: rgb(152, 252, 255); background-color: rgb(47, 97, 99); padding: 10px; border-radius: 10px;}
+.navbar-links:hover { color: rgb(152, 252, 255); background-color: rgb(63, 63, 63);}
+.navbar {display: flex; justify-content: center;}
+.navbar li {margin: 0 5px;}
+.prod-card {flex-wrap: wrap;}
+.prof-pict {border-radius: 100px;}
+.prof-pict:hover {transform: scale(1.1); transition: ease 1s;}
+.LogoLink:hover {transform: scale(1.15);}
+.perfil {display: flex; justify-content: center; text-align: center; flex-direction: column;}
+
+.cajaInicio {display: flex; justify-content: center;}
+.cajaInicio div {margin: 15px; text-align: center;}
+
+ul {list-style-type: none; margin: 0; padding: 10px;}
+
+main {padding-top: 150px;}
+
+.vuelos {display: flex;}
+.vuelo {text-align: center;}
+.flex {display: flex; justify-content:center; align-items: center; flex-wrap: wrap; gap: 15px;}
+.cajaMayor {margin: 0px; padding: 10px; background-color: black;}
+.cajita {border: 2px solid black;}
+.comentarios {text-align: center;}
+
+.img-logo:hover {transform: scale(1.2); } 
+
+.contenedorDeVideos {margin: 0px; padding: 0px; background-color: black;}
+#redes {text-align: center;}
+
+.tabla {border: 2px solid black; text-align: center; margin: 10px; background-color: antiquewhite;}
+.tabla th {border: 2px solid black;}
+#vacio {border: 0px solid antiquewhite;}
+.letraColor {color:blue}
+
+label {margin: 5px;}
+input {border-radius: 5px; border-color: rgb(5, 151, 177);}
+textarea {border-radius: 5px; border-color: rgb(5, 151, 177);}
+.enviar {border-radius: 7px; background-color: rgb(5, 151, 177); color: white; border-color: blue;}
+.enviar:hover {border-radius: 7px; background-color: rgb(143, 143, 143); color: rgb(0, 0, 0); border-color: rgb(255, 101, 255);}
+.formulario {max-width:fit-content; margin: auto;}
+form {border: 1px solid black; max-width: fit-content; margin: 10px; padding: 5px; background-color: rgb(255, 240, 223);}
+form div {margin: 5px;}
+input:focus {background-color: aqua;}
+textarea:focus {background-color: aqua;}
+.fa-certificate {color: lime;}
+.fa-cart-shopping:hover {color: lime;}
+
+summary:hover {color: rgb(255, 255, 255);}
+
+.producto {border: 1px solid black; border-radius: 10px; text-align: center; background-color: rgb(76, 129, 131); margin: 10px; padding: 10px; padding-bottom: 20px;}
+.producto:hover {background-color: bisque; transition: ease 1s;}
+.btn-comprar {background-color: white; padding: 10px; border-radius: 15px;}
+.btn-comprar:hover {background-color: chocolate; transition: ease 1s;}
+.comprar-link {text-decoration: none; color: black; border: 1px solid black; border-radius: 10px; background-color: rgb(255, 175, 213); padding: 10px;}
+.comprar-link:hover {color: rgb(28, 50, 248); background-color: darkkhaki;}
+
+.reseñas {margin-top: 20px ;display: grid; gap: 20px; padding: 10px; border: 1px solid black; margin-left: auto;margin-right: auto;  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); max-width: 700px;}
+.card {padding: 10px; text-align: center; background-color: darkkhaki; color: rgb(79, 44, 206); box-shadow: 3px 3px rgba(174, 102, 189, 0.6); border: none; border-radius: 5px;}
+.card:hover {transform: scale(1.01); transition: ease 1s; background-color: aquamarine; box-shadow: 3px 3px rgba(26, 38, 216, 0.6)}
+.espacio {margin-top: 20px;}
+.card img {width: 50%;}
+
+footer {background-color: rgb(63, 63, 63);}
+
+
+@media (max-width: 374px) {
+  .navbar { align-items: center; }
+  .navbar-links {display: inline-block;  min-width: 25px; text-align: center;}
+  .fotoTexto {flex-direction: column;}
+}
+@media (max-width: 450px) {
+  .comentarios {width: 80%; text-align: center;}
+  .navbar-links {padding: 5px; }
+  .vuelos {width: 100%; flex-wrap: wrap; text-align: center;}
+  .dron {width: 60%; }
+}
+@media (max-width: 500px) {
+  .redes {
+    flex-direction: row;
+    align-items: center;}
+}
+@media (max-width: 600px) {
+   .flex, .cajaInicio {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+@media (max-width: 800px) {
+  .neo {width: 40%;}
+  .mini {width: 80%;}
+  .fotoTexto {display: flex; justify-content: center; flex-wrap: wrap;}
+}
+@media (min-width: 1000px) {
+  .neo {width: 60%; }
+  .mini {width: 80%;}
+  .fotoTexto {display: flex; justify-content: center;}
+}
+
+

@@ -1,0 +1,4 @@
+Este proyecto es una página web tipo e-commerce desarrollada como parte de un curso de Front-End de Talento Tech. La página está estructurada con HTML y utiliza las etiquetas <header>, <main>, y <footer> para organizar el contenido. El objetivo es aprender a crear la estructura básica de una página web y prepararla para futuras mejoras con CSS y JavaScript.
+Mi idea es hacer una página donde muestro un poco de mi hobbie y hago un pequeño e-commerce para quien quiera sumarse a este hobbie.
+
+Para recibir los comentarios de la gente para contactarse conmigo, utilicé Formspree, donde me tuve que registrar en la página, hacer una pequeña encuesta y al final me tira un código para insertar en mi html para linkear la página con mi cuenta y mi mail donde me llegarán los comentarios para poder contactarme. Esto es muy útil y sencillo con un servicio gratuito para recibir comentarios de la gente.
